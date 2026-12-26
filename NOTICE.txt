@@ -1,4 +1,4 @@
-Bambu-P4 is a recode of BambuHelper (https://github.com/Keralots/BambuHelper) for two 4.3" ESP32-P4 boards.
+Bambu-P4 is a recode of BambuHelper (https://github.com/Keralots/BambuHelper) for a 4.3" ESP32-P4 touch display.
 Its look, its MQTT commands, how printers are found on the network, and its printer-error tables and rules (components/bambu_hms, from BambuHelper
 commit 604463d552a7cfe0ffd1f482abb04338dc804550) come from BambuHelper, under this licence:
 
@@ -36,4 +36,4 @@ cJSON (https://github.com/DaveGamble/cJSON, copyright (c) 2009-2017 Dave Gamble 
 (https://github.com/FreeRTOS/FreeRTOS-Kernel, copyright (c) Amazon.com, Inc. or its affiliates). Under the Apache License 2.0
 (https://www.apache.org/licenses/LICENSE-2.0): ESP-IDF and Espressif's components (https://github.com/espressif/esp-idf, copyright (c)
 Espressif Systems (Shanghai) Co., Ltd.; the parts by others are listed at
-https://docs.espressif.com/projects/esp-idf/en/stable/esp32p4/COPYRIGHT.html) and Waveshare's board support package.
+https://docs.espressif.com/projects/esp-idf/en/stable/esp32p4/COPYRIGHT.html).

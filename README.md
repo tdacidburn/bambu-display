@@ -14,19 +14,14 @@ This works from version 0.3.0 on. What's new in each version is under
 
 For a display that runs an older version, or can't reach this page:
 
-1. Download the file for your board from the [newest release](https://github.com/tdacidburn/bambu-display/releases/latest):
-
-   | Board | File |
-   |---|---|
-   | Guition JC4880P443C_I_W | `bambu_p4_jc4880.bin` |
-   | Waveshare ESP32-P4-WIFI6-Touch-LCD-4.3 | `bambu_p4.bin` |
-
+1. Download `bambu_p4_jc4880.bin` from the [newest release](https://github.com/tdacidburn/bambu-display/releases/latest). It's for the
+   Guition JC4880P443C_I_W, the one board this firmware is made for.
 2. Double-tap the clock on the display. It shows its address.
 3. Open that address in a browser on the same Wi-Fi.
 4. Type the display's password, choose the file, and press **Install Update** (**Upload OTA Firmware** in older versions).
 5. Leave the display plugged in. It restarts by itself.
 
-Make sure it's the file for your own board. Newer versions refuse the other one, the oldest don't.
+Make sure it's this file. Newer versions refuse any other, the oldest don't.
 
 ## What a display accepts
 
