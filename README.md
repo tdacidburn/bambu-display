@@ -1,6 +1,11 @@
-# Bambu display: firmware
+# Printer and camera display: custom firmware
 
-Finished firmware for a 4.3" touch display that shows one or two Bambu Lab 3D printers: progress, temperatures, filament and errors.
+**Is this what you're looking for?** This is a custom, hybrid firmware made for one particular setup: one or two Bambu Lab printers and up to
+two Tapo cameras, on one particular board. It isn't firmware for a printer, and it isn't made by Bambu Lab or Tapo. If you only want a display
+for a Bambu Lab printer, [BambuHelper](https://github.com/Keralots/BambuHelper), which this is based on, may suit you better. You're welcome
+to use this one too.
+
+Finished firmware for a 4.3" touch display that shows one or two Bambu Lab 3D printers: progress, temperatures, filament and errors. A page of its own shows a Tapo camera beside each printer.
 
 ## Your display updates itself from here
 
@@ -33,4 +38,4 @@ the checksum of each file.
 Based on [BambuHelper](https://github.com/Keralots/BambuHelper) by Rafał Stolarek (MIT licence). The other software in it and the licences
 are in [NOTICE.txt](NOTICE.txt).
 
-This is a hobby project. It isn't made by Bambu Lab, and has no connection with them.
+This is a hobby project. It isn't made by Bambu Lab or Tapo, and has no connection with them.
